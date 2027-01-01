@@ -1,0 +1,1 @@
+export default ({mode})=>({base:'./',build:{assetsInlineLimit:mode==='offline'?20000000:4096,chunkSizeWarningLimit:900,target:'es2022',modulePreload:false}})

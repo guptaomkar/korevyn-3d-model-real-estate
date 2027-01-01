@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 650">
+<rect width="620" height="650" fill="#f6f3eb"/>
+<g stroke="#313c43" stroke-width="7" fill="#fffdf8">
+<path d="M65 518V206h117V60h338v146h22v180H414v180H65v-8"/>
+<path d="M414 386h-90V250h218M245 60v200h-63v-54M182 155h63M65 350h178v-55M65 251h98v-45M245 250h79M245 350h44m35 0h-7" fill="none"/>
+</g>
+<g fill="#fdfbf3" stroke="#fffdf8" stroke-width="10"><path d="M245 114v32m0 69v31m58 4h-37m58 60v32M243 312v32M112 251h29"/></g>
+<g stroke="#ac9065" stroke-width="5"><path d="M301 60h122M374 250h85M405 386h55M157 566h167M65 258v66M520 104v72"/></g>
+<g fill="#ded6c8" stroke="#ae9f87" stroke-width="1.5">
+<rect x="304" y="72" width="117" height="117" rx="3"/><rect x="311" y="77" width="47" height="22" rx="4"/><rect x="365" y="77" width="47" height="22" rx="4"/>
+<rect x="415" y="267" width="115" height="80" rx="3"/><rect x="501" y="276" width="23" height="61" rx="5"/>
+<path d="M78 264h24v48h76v26H78Z"/><rect x="149" y="388" width="110" height="32" rx="8"/><rect x="170" y="434" width="70" height="31" rx="10"/><rect x="317" y="426" width="55" height="87" rx="15"/>
+</g>
+<g font-family="Arial,sans-serif" fill="#24343a" font-size="14" text-anchor="middle">
+<text x="378" y="220">Primary bedroom</text><text x="433" y="371">Bedroom</text><text x="164" y="295">Kitchen</text><text x="215" y="505">Living room</text><text x="215" y="526">5.35 × 3.05 m</text><text x="344" y="475">Dining</text><text x="115" y="231" font-size="12">Dry yard</text><text x="214" y="112">Bath</text><text x="214" y="205">Bath</text><text x="36" y="544">01 →</text><text x="310" y="620" font-size="12" letter-spacing="2">HOME 01　 /　 SCHEMATIC ONLY</text>
+</g></svg>
